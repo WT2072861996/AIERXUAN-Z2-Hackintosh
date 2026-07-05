@@ -76,41 +76,42 @@
 
 ```
 EFI/OC/Kexts/
-├── Lilu.kext                   ✅ 内核补丁框架
-├── VirtualSMC.kext             ✅ SMC 模拟
-├── WhateverGreen.kext          ✅ GPU 补丁
-├── AppleALC.kext               ✅ 声卡驱动
-├── RealtekRTL8111.kext         ✅ 有线网卡驱动
-├── USBPorts.kext               ✅ USB 定制映射
-├── VoodooPS2Controller.kext    ✅ PS/2 键盘
-├── VoodooSMBus.kext            ✅ Synaptics 触控板
-├── SMCBatteryManager.kext      ✅ 电池传感器
-├── SMCProcessor.kext           ✅ CPU 传感器
-├── SMCSuperIO.kext             ✅ 风扇/温度
-├── SMCLightSensor.kext         ✅ 环境光传感器
-├── BrightnessKeys.kext         ✅ 亮度按键
-├── ECEnabler.kext              ✅ 嵌入式控制器
-├── Sinetek-rtsx.kext           ✅ SD 读卡器
-└── RestrictEvents.kext         ✅ 事件限制
+├── Lilu.kext           ✅
+├── VirtualSMC.kext           ✅
+├── WhateverGreen.kext           ✅
+├── AppleALC.kext           ✅
+├── RealtekRTL8111.kext           ✅
+├── AirportItlwm.kext           ✅
+├── IntelBluetoothFirmware.kext           ✅
+├── IntelBTPatcher.kext           ✅
+├── BlueToolFixup.kext           ✅
+├── USBToolBox.kext           ✅
+├── UTBMap.kext           ✅
+├── VoodooPS2Controller.kext           ✅
+├── VoodooRMI.kext           ✅
+├── BrightnessKeys.kext           ✅
+├── SMCBatteryManager.kext           ✅
+├── SMCProcessor.kext           ✅
+├── SMCSuperIO.kext           ✅
+├── SMCLightSensor.kext           ✅
+├── RestrictEvents.kext           ✅
+├── Sinetek-rtsx.kext           ✅
+├── CtlnaAHCIPort.kext           ✅
+└── XHCI-unsupported.kext           ✅
 ```
-
 ### SSDT 热补丁
 
 ```
 EFI/OC/ACPI/
-├── SSDT-PLUG.aml       ✅ CPU 电源管理 (XCPM)
-├── SSDT-EC.aml         ✅ EC 仿冒 (Coffee Lake 必需)
-├── SSDT-PNLF.aml       ✅ 背光控制
-├── SSDT-USBX.aml       ✅ USB 电源属性
-├── SSDT-SBUS.aml       ✅ SMBus 支持
-├── SSDT-MCHC.aml       ✅ MCHC 仿冒
-├── SSDT-HPET.aml       ✅ HPET IRQ 修复
-├── SSDT-RTC0.aml       ✅ RTC 兼容性
-├── SSDT-DMAC.aml       ✅ DMA 控制器修复
-├── SSDT-UNC.aml        ✅ 不可靠设备修复
-└── SSDT-PS2.aml        ✅ PS/2 键盘
+├── SSDT-PLUG.aml       ✅
+├── SSDT-PNLF.aml       ✅
+├── SSDT-SBUS.aml       ✅
+├── SSDT-MCHC.aml       ✅
+├── SSDT-PMC.aml       ✅
+├── SSDT-XOSI.aml       ✅
+├── SSDT-ALSD.aml       ✅
+└── SSDT-Disable_GPU_PEG0.aml       ✅
 ```
-
 ### Drivers
 
 | Driver | 说明 |
